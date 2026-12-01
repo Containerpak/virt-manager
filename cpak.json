@@ -4,7 +4,7 @@
   "name": "Virtual Machine Manager",
   "description": "Manage virtual machines through libvirt.",
   "version": "5.1.0",
-  "image": "ghcr.io/containerpak/virt-manager@sha256:5b2f070a87d090df874dc2bb9acda5e46478c2b364aa2116d354133dddf17213",
+  "image": "ghcr.io/containerpak/virt-manager@sha256:b96a58088ca1edd6e5deb7659f3e05680ed56540b110f80e52b08d8323d9f25f",
   "binaries": [
     "/usr/bin/virt-manager"
   ],
